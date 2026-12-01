@@ -12,7 +12,7 @@ When $`q\le2`$, use a first-site congruence to rotate the coefficient support in
 
 ```math
 K=\begin{pmatrix}0_{2d\times 2d}&A\\B&0_{d\times d}\end{pmatrix},
-\qquad \operatorname{rank}K\le 2d.
+\qquad \mathrm{rank}K\le 2d.
 ```
 
 Each off-diagonal block has rank at most $`d`$. The [identity Choi support](exact-recovery.md#exact-filtering-for-one-effect) rules out full-space success. The proof only uses the first cut, so it covers arbitrary coherent processing of subsequent arrivals and unlimited classical records. The same rank bound limits the normalized entanglement fidelity of any accepted branch on a maximally entangled input to $`2/3`$. In fact every pure leaf has Schmidt rank at most $`2d`$ across reference and receiver, and applying local trace-decreasing operations does not increase that rank. The bound on overlap with a $`3d`$-dimensional maximally entangled state follows from Cauchy–Schwarz on the Schmidt coefficients and linearity on mixtures.

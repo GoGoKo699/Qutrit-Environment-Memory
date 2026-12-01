@@ -3,7 +3,7 @@
 The antisymmetric qutrit Werner–Holevo channel sends a qutrit to the receiver and leaves a qutrit at the helper. Fix the computational basis on both. The channel on the receiver's system is
 
 ```math
-\Phi(X)=\frac{\operatorname{Tr}(X)I-X^T}{2}.
+\Phi(X)=\frac{\mathrm{Tr}(X)I-X^T}{2}.
 ```
 
 Write $`L_0=|1\rangle\langle2|-|2\rangle\langle1|`$ and define $`L_1,L_2`$ by cyclic permutation. Its Kraus operators are $`L_i/\sqrt{2}`$. The fixed isometry sends $`|x\rangle`$ to $`\sum_i L_i|x\rangle\otimes|i\rangle/\sqrt{2}`$. These three operators are Hilbert–Schmidt orthonormal. The environment and receiver marginals each realize $`\Phi`$ in the chosen bases.

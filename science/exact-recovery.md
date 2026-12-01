@@ -18,7 +18,7 @@ The maximum is $`\sigma_{\min}(K)^2`$. A single success Kraus operator $`R=\sigm
 
 Regard $`a`$ as a $`3\times3`$ coefficient matrix $`A`$. Write $`L(x)=\sum_i x_iL_i`$. Under a unitary congruence $`L(x)\mapsto U L(x) U^T`$, the coefficient transforms by $`x\mapsto (\det U)\overline U x`$. This follows from the alternating tensor in three dimensions. The map onto coefficient unitaries is surjective. For a desired $`W`$, take $`U=t\overline W`$ with $`|t|=1`$ and $`t^2=\det W`$. Therefore independent congruences on the two data factors implement the two coefficient rotations in a singular-value decomposition of $`A`$. Left and right multiplication on the data are unitary and preserve every singular value of $`K(A)`$.
 
-Reduce to nonnegative diagonal coefficients $`a,b,c`$. Each off-diagonal pair $`\{|ij\rangle,|ji\rangle\}`$ is invariant, and the associated two singular values both equal half the coefficient for the omitted index. The remaining space $`\operatorname{span}\{|00\rangle,|11\rangle,|22\rangle\}`$ carries the symmetric block
+Reduce to nonnegative diagonal coefficients $`a,b,c`$. Each off-diagonal pair $`\{|ij\rangle,|ji\rangle\}`$ is invariant, and the associated two singular values both equal half the coefficient for the omitted index. The remaining space $`\mathrm{span}\{|00\rangle,|11\rangle,|22\rangle\}`$ carries the symmetric block
 
 ```math
 \frac12\begin{pmatrix}

@@ -290,11 +290,11 @@ The 30 milestones comprise 12 background and 18 innovation milestones. The backg
 
 **Central question.** Which statements follow from the proofs, and which require a new model or a new argument?
 
-**Understanding target.** Distinguish explicit filters and detector layouts, finite numerical checks, universal exact bounds and coding lower bounds. Keep helper memory, message count, receiver work and repeated channel uses separate.
+**Understanding target.** Explain how a sequential Weyl measurement realizes a vector with bounded Schmidt rank and how a block support bound forces exact success to fall with length. Distinguish the exact four-use graph certificate from the bounds on arbitrary four-use detectors.
 
-**Dependencies and connection.** M20–M28. The conclusions rely on the specified bath dilation, classical communication, exact reference preservation and arrival model. A changed resource can define a different theorem.
+**Dependencies and connection.** M20–M28. The vector optimization identifies the whole sequential measurement class at a fixed coherent memory size. Its general implementation and the connected path detector have different classical transcript sizes.
 
-**Sources.** [Model](../science/model.md) · [Science guide](../science/README.md)
+**Sources.** [Model](../science/model.md) · [Longer blocks](../science/longer-blocks.md) · [Exact integer checks](../verification/README.md)
 
 ### M30 The complete operational story
 
@@ -302,6 +302,6 @@ The 30 milestones comprise 12 background and 18 innovation milestones. The backg
 
 **Understanding target.** Explain how coherent bath readout creates invertible branches, why the receiver can herald full-space recovery, where the two-use probability and message bounds come from, and how parity and timing set the memory threshold. Then contrast this task with coding through the full flagged channel.
 
-**Dependencies and connection.** M13–M29. Join the measurement, correction, resource and coding statements under their respective assumptions.
+**Dependencies and connection.** M13–M29. Join the measurement, correction, resource and coding statements under their respective assumptions. A qutrit makes exact recovery possible at every even length, while a fixed-size memory cannot maintain constant full-space success.
 
 **Sources.** [Science guide](../science/README.md) · [Exact recovery](../science/exact-recovery.md) · [Sequential memory](../science/sequential-memory.md) · [Capacity account](../science/capacity.md)

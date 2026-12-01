@@ -18,7 +18,7 @@ For a rank-one environment effect $`|a_x\rangle\langle a_x|`$, write $`K_x`$ for
 \mathcal F(\rho)=\sum_x K_x\rho K_x^\dagger\otimes |x\rangle\langle x|_C.
 ```
 
-A Stinespring isometry sends $`|\psi\rangle`$ to $`\sum_xK_x|\psi\rangle\otimes|x\rangle_C|x\rangle_{C'}`$. The complementary channel reads only the classical distribution of $`x`$. The receiver can simulate it by discarding the data and retaining the flag, so $`\mathcal F`$ is degradable. For repeated independent uses of this entire flagged block, its quantum capacity per block is the maximum of its single-block coherent information. With $`p_x=\operatorname{Tr}(K_x\rho K_x^\dagger)`$, the copied flags cancel from the entropy difference, leaving
+A Stinespring isometry sends $`|\psi\rangle`$ to $`\sum_xK_x|\psi\rangle\otimes|x\rangle_C|x\rangle_{C'}`$. The complementary channel reads only the classical distribution of $`x`$. The receiver can simulate it by discarding the data and retaining the flag, so $`\mathcal F`$ is degradable. For repeated independent uses of this entire flagged block, its quantum capacity per block is the maximum of its single-block coherent information. With $`p_x=\mathrm{Tr}(K_x\rho K_x^\dagger)`$, the copied flags cancel from the entropy difference, leaving
 
 ```math
 I_c(\rho,\mathcal F)=\sum_{x:p_x>0}p_x S(K_x\rho K_x^\dagger/p_x).

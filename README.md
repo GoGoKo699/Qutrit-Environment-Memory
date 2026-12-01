@@ -12,7 +12,7 @@ The helper holds the first environment qutrit until the second arrives and sends
 
 The full-space memory threshold holds beyond two uses. One qubit never suffices. One qutrit suffices for every even block by applying the Bell protocol to consecutive pairs. Every odd block is obstructed even with a joint measurement of all environments. [Memory proof](science/sequential-memory.md)
 
-For any fixed memory dimension the optimal exact full-space probability decays exponentially with block length. A sequential Weyl measurement realizes every feasible pure effect orbit, reducing the full optimization to one vector with bounded Schmidt rank. At four uses a connected one-qutrit protocol matches independent pairs at $`9/16`$, and no pure stabilizer seed exceeds it. [Longer blocks](science/longer-blocks.md)
+For any fixed memory dimension an exponentially decaying bound limits the optimal exact full-space probability. A sequential Weyl measurement realizes every feasible pure effect orbit, reducing the full optimization to one vector with bounded Schmidt rank. At four uses a connected one-qutrit protocol matches independent pairs at $`9/16`$, and no pure stabilizer seed exceeds it. [Longer blocks](science/longer-blocks.md)
 
 Keeping all Bell outcomes and dropping the filter gives a separate coding result. The repeated pair monitor supports $`\tfrac12\log_2 3+\tfrac23`$ qubits per channel use. Every separable environment measurement is limited to one qubit per use. [Communication rate](science/capacity.md)
 

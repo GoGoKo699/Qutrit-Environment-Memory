@@ -14,13 +14,13 @@ p_{n,q}=D\max_{a\in\mathcal S_{n,q}}\sigma_{\min}(K(a))^2.
 
 The unrestricted optimum $`p_n`$ is given by the same formula over all normalized vectors. The maximum exists by compactness. For the converse, refine each measurement leaf. Its vector has Schmidt rank bounded by the carried register at every cut, as in the [first-arrival argument](sequential-memory.md#the-first-arrival-limits-the-rank). The sum of the squared leaf norms is $`D`$ by completeness. Each normalized leaf contributes at most its minimum squared singular value times its squared norm. This proves the converse for both models.
 
-For achievability, fix one vector $`a`$ in $`\mathcal S_{n,q}`$. Define $`\rho_k`$ to be its reduced density operator on the first $`k`$ sites and let $`r_k=\operatorname{rank}\rho_k`$. Choose full-row-rank maps $`X_k`$ such that $`X_k^\dagger X_k=\rho_k`$, with $`X_0=1`$ and $`X_n=\langle a|`$. The support of $`\rho_k`$ lies in the support of $`\rho_{k-1}\otimes I`$. Hence there is a map $`B_k`$ from the previous register and current qutrit to the new register with
+For achievability, fix one vector $`a`$ in $`\mathcal S_{n,q}`$. Define $`\rho_k`$ to be its reduced density operator on the first $`k`$ sites and let $`r_k=\mathrm{rank}\rho_k`$. Choose full-row-rank maps $`X_k`$ such that $`X_k^\dagger X_k=\rho_k`$, with $`X_0=1`$ and $`X_n=\langle a|`$. The support of $`\rho_k`$ lies in the support of $`\rho_{k-1}\otimes I`$. Hence there is a map $`B_k`$ from the previous register and current qutrit to the new register with
 
 ```math
-X_k=B_k(X_{k-1}\otimes I),\qquad \operatorname{Tr}_{E_k}(B_k^\dagger B_k)=I_{r_{k-1}}.
+X_k=B_k(X_{k-1}\otimes I),\qquad \mathrm{Tr}_{E_k}(B_k^\dagger B_k)=I_{r_{k-1}}.
 ```
 
-Indeed the support inclusion gives the factorization. Inserting it into $`\operatorname{Tr}_{E_k}\rho_k=\rho_{k-1}`$ gives the second equality by the surjectivity of $`X_{k-1}`$.
+Indeed the support inclusion gives the factorization. Inserting it into $`\mathrm{Tr}_{E_k}\rho_k=\rho_{k-1}`$ gives the second equality by the surjectivity of $`X_{k-1}`$.
 
 Take the nine one-qutrit Weyl unitaries $`W_g=X^u Z^v`$ for $`u,v\in\{0,1,2\}`$. At step $`k`$, use the Kraus operators $`B_k(I\otimes W_g^\dagger)/\sqrt{3}`$ and report $`g`$. The Weyl average on the current qutrit is its trace times $`I/3`$, so the nine Kraus effects sum to identity on the current domain. The measurement retains a register of dimension $`r_k\le q`$ until the next arrival. Telescoping the factorization, the fine-grained leaf for $`(g_1,\ldots,g_n)`$ is the bra $`3^{-n/2}\langle a|\bigotimes_k W_{g_k}^\dagger`$. These leaves form a complete POVM. The independent skew-space congruences from the [two-use argument](exact-recovery.md#singular-values-in-the-two-use-skew-space) apply to all $`n`$ factors, so the leaf singular spectra are identical up to their common norm. The receiver filters according to the word of Weyl labels. There are at most $`9^n`$ transcripts in this general construction. An unrestricted helper can use the same construction with a sufficiently large register.
 
@@ -75,20 +75,20 @@ The general four-use optimization lies between $`9/16`$ and the upper bound of a
 
 ## An upper bound for joint measurements at any length
 
-The optimal unrestricted success satisfies $`p_n\le3/4`$ for every $`n\ge1`$. Fix a normalized effect $`a`$ and write $`K(a)=\sum_i L_i\otimes X_i`$, with the $`X_i`$ acting on the remaining $`d=3^{n-1}`$ dimensions. Define $`B=\sum_i X_i^\dagger X_i`$, so $`2\operatorname{Tr}B=1`$. If $`K(a)`$ is singular, its contribution vanishes. Otherwise $`B`$ is invertible. Put $`Y_i=X_i B^{-1/2}`$ and form the positive Gram matrix $`G=[Y_i^\dagger Y_j]_{i,j}`$. Let $`M`$ be the first-slot transpose of $`G`$. Its first-slot trace is $`I_d`$. The Gram matrix has trace $`d`$ and rank at most $`d`$, so $`\operatorname{Tr} M^2=\operatorname{Tr}G^2\ge d`$.
+The optimal unrestricted success satisfies $`p_n\le3/4`$ for every $`n\ge1`$. Fix a normalized effect $`a`$ and write $`K(a)=\sum_i L_i\otimes X_i`$, with the $`X_i`$ acting on the remaining $`d=3^{n-1}`$ dimensions. Define $`B=\sum_i X_i^\dagger X_i`$, so $`2\mathrm{Tr}B=1`$. If $`K(a)`$ is singular, its contribution vanishes. Otherwise $`B`$ is invertible. Put $`Y_i=X_i B^{-1/2}`$ and form the positive Gram matrix $`G=[Y_i^\dagger Y_j]_{i,j}`$. Let $`M`$ be the first-slot transpose of $`G`$. Its first-slot trace is $`I_d`$. The Gram matrix has trace $`d`$ and rank at most $`d`$, so $`\mathrm{Tr} M^2=\mathrm{Tr}G^2\ge d`$.
 
-Let $`t=\sigma_{\min}(K(a))^2`$. Multiplying the skew generators gives the Gram matrix of the right-whitened operator $`K(a)(I\otimes B^{-1/2})`$ as $`I-M`$. Therefore $`I-M\ge t(I\otimes B^{-1})`$. The symmetric transpose-depolarizing map $`A\mapsto\operatorname{Tr}(A)I+A^T`$ is completely positive because its Choi operator is twice the symmetric projection. On the first slot of $`G`$ it gives $`I+M\ge0`$. Taking the trace against this positive matrix gives
+Let $`t=\sigma_{\min}(K(a))^2`$. Multiplying the skew generators gives the Gram matrix of the right-whitened operator $`K(a)(I\otimes B^{-1/2})`$ as $`I-M`$. Therefore $`I-M\ge t(I\otimes B^{-1})`$. The symmetric transpose-depolarizing map $`A\mapsto\mathrm{Tr}(A)I+A^T`$ is completely positive because its Choi operator is twice the symmetric projection. On the first slot of $`G`$ it gives $`I+M\ge0`$. Taking the trace against this positive matrix gives
 
 ```math
-4t\,\operatorname{Tr}B^{-1}\le 3d-\operatorname{Tr}M^2\le 2d.
+4t\,\mathrm{Tr}B^{-1}\le 3d-\mathrm{Tr}M^2\le 2d.
 ```
 
-The trace harmonic mean gives $`\operatorname{Tr}B^{-1}\ge 2d^2`$. Thus $`3dt\le3/4`$, as required by the [one-state optimization](#one-state-optimization).
+The trace harmonic mean gives $`\mathrm{Tr}B^{-1}\ge 2d^2`$. Thus $`3dt\le3/4`$, as required by the [one-state optimization](#one-state-optimization).
 
-For a bound below $`3/4`$ at four uses, keep $`3dt\le(3/4)d^2/\operatorname{Tr}[(2B)^{-1}]`$. The state $`\sigma=2B`$ is the marginal of the normalized Gram matrix $`K(a)^\dagger K(a)`$. Since $`K(a)^T=(-1)^nK(a)`$, its input Gram matrix is the conjugate of its output Gram matrix. Thus $`\sigma`$ is the three-site Werner–Holevo output of a state of rank at most three. At $`d=27`$ the squared Frobenius deviation $`v=\|\sigma-I/d\|_F^2`$ is at least $`v_0=2^{-6}(1/3-1/27)=1/216`$. For the eigenvalues $`\lambda_i`$ of $`\sigma`$,
+For a bound below $`3/4`$ at four uses, keep $`3dt\le(3/4)d^2/\mathrm{Tr}[(2B)^{-1}]`$. The state $`\sigma=2B`$ is the marginal of the normalized Gram matrix $`K(a)^\dagger K(a)`$. Since $`K(a)^T=(-1)^nK(a)`$, its input Gram matrix is the conjugate of its output Gram matrix. Thus $`\sigma`$ is the three-site Werner–Holevo output of a state of rank at most three. At $`d=27`$ the squared Frobenius deviation $`v=\|\sigma-I/d\|_F^2`$ is at least $`v_0=2^{-6}(1/3-1/27)=1/216`$. For the eigenvalues $`\lambda_i`$ of $`\sigma`$,
 
 ```math
-\frac{\operatorname{Tr}\sigma^{-1}}{d^2}
+\frac{\mathrm{Tr}\sigma^{-1}}{d^2}
 =1+\sum_i\frac{(\lambda_i-1/d)^2}{\lambda_i}
 \ge1+\frac{v}{1/d+\sqrt{(d-1)v/d}}.
 ```
