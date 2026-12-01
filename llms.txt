@@ -1,0 +1,17 @@
+# Qutrit Environment Memory
+
+> Exact recovery of independent antisymmetric qutrit Werner–Holevo channels with a sequential environment helper and receiver-side heralding.
+
+## Scientific route
+
+- [Model](science/model.md): channel, helper access, exact identity on an arbitrary reference and counted resources.
+- [Two-use optimum](science/exact-recovery.md): skew-space singular values, probability 3/4, Bell circuit and classical message frontier.
+- [Memory threshold](science/sequential-memory.md): branch rank, qubit impossibility, even and odd lengths and logical dimension.
+- [Longer blocks](science/longer-blocks.md): sequential Weyl construction, fixed-memory decay and the four-arrival graph result.
+- [Rates with every outcome](science/capacity.md): separable converse and fixed pair monitors.
+- [Prior work](references/RELATED_WORK.md): deterministic correction, stochastic inverse filters, mixed-unitary geometry and unconstrained assistance.
+
+## Learning and verification
+
+- [Learning route](learning/README.md): one educational anchor and exactly 30 milestones.
+- [Verification](verification/README.md): reproducible finite matrix checks and their scope.
