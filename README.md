@@ -19,6 +19,7 @@ Keeping all Bell outcomes and dropping the filter gives a separate coding result
 ## Read the science
 
 - [Scientific account](science/README.md) leads through the exact recovery task, optimality proof and longer-block results.
+- [Tetrahedral-Environment-Erasure](https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure) applies the same receiver flag to a single four-level dephasing use. The [filter application](science/tetrahedral-filter.md) compares what local, interactive and separable bath measurements can recover on that channel.
 - [Related work](references/RELATED_WORK.md) credits earlier environment-assisted correction, inverse filtering and skew-space geometry.
 
 ## Learn and reproduce
