@@ -7,7 +7,7 @@ The same [inverse filter used for the qutrit Bell branches](exact-recovery.md#ex
 The dilation sends $`|j\rangle`$ to $`|j\rangle|\psi_j\rangle|\overline{\psi_j}\rangle`$, where the Bloch vectors $`r_j`$ of the four qubit markers are the sign triples of positive product divided by $`\sqrt3`$. The product marker overlaps are $`1/3`$ for distinct labels. Write $`P_a=(I+a\cdot\sigma)/2`$ for a qubit projector. For a rank-one product bath outcome $`wP_a\otimes\overline{P_b}`$, the system branch $`D`$ is diagonal and
 
 ```math
-D^\dagger D=\frac{w}{4}\operatorname{diag}_j\bigl[(1+a\cdot r_j)(1+b\cdot r_j)\bigr].
+D^\dagger D=\frac{w}{4}\mathrm{diag}_j\bigl[(1+a\cdot r_j)(1+b\cdot r_j)\bigr].
 ```
 
 Put $`\lambda=\lambda_{\min}(D^\dagger D)`$. If $`\lambda>0`$, write $`D=U|D|`$ and apply the phase correction $`U^\dagger`$ followed by the accepted contraction $`\sqrt{\lambda}\,|D|^{-1}`$. When all moduli are equal and positive, the phase correction alone suffices. When $`\lambda=0`$, the receiver always flags failure.
