@@ -59,3 +59,9 @@ The [memory proof](../science/sequential-memory.md) uses the Schmidt rank of a r
 The [longer-block proof](../science/longer-blocks.md) turns the same Schmidt rank restriction into a constructive criterion. Factor the desired pure effect using its successive reduced states and complete each instrument with a local Weyl twirl. Then compare its branch spectrum to the maximally mixed state on successive data blocks. This explains why a fixed memory can give positive success at every even length while the probability still decreases exponentially.
 
 The [capacity account](../science/capacity.md) keeps all helper outcomes and omits inverse filtering. Each outcome flag tells the receiver which branch acted. The coherent information of this flagged channel is a different figure of merit from the probability of exact whole-block recovery. The coding theorem explains how repeated independent pair measurements can be used with encoding and decoding across many blocks.
+
+## Apply the filter to product markers
+
+After [M16](MILESTONES.md#m16-the-receivers-inverse-filter), use [Watrous §§2.2.2 and 2.3.2](https://jhwatrous.github.io/TQI.2.pdf) to build the accepted map for one diagonal branch of [Tetrahedral-Environment-Erasure](https://github.com/GoGoKo699/Tetrahedral-Environment-Erasure). Contract each of the two marker kets with its local measurement bra. Find the smallest squared modulus of the four resulting diagonal entries, then choose a phase correction and the attenuation that this minimum permits. Write the accepted Choi operator on the input and reference and verify its rank and weight.
+
+Repeat for equal-axis Pauli measurements, including all four pairs of bath outcomes. Sum the coefficients of the identity map after the receiver's filters and recover the yield 1 − 1/√3. Then compare the bath completeness checks for that local measurement and for the separable five-ninths witness in the [worked application](../science/tetrahedral-filter.md).
